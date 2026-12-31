@@ -1,0 +1,19 @@
+Aula Studio dependency notices
+Generated with cargo-about for the Linux and Windows releases.
+Each notice applies to the crates listed immediately above it.
+Keep this file with SUPPLEMENTAL-NOTICES.txt.
+
+{{#each licenses}}
+================================================================================
+{{name}} ({{id}})
+{{#each used_by}}
+  {{crate.name}} {{crate.version}}
+{{/each}}
+
+{{#if (and (eq id "MIT") (not source_path))}}
+See SUPPLEMENTAL-NOTICES.txt for the original MIT notices for these packages.
+
+{{else}}
+{{{text}}}
+{{/if}}
+{{/each}}

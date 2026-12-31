@@ -1,0 +1,45 @@
+name: Bug report
+description: Report unexpected behavior in the editor, CLI or lighting player.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Remove private paths and macro contents. For security issues, see [SECURITY.md](https://github.com/CBoYXD/aula-studio/blob/main/SECURITY.md).
+  - type: input
+    id: version
+    attributes:
+      label: Aula Studio version
+      description: Run aula --version or check the Device page.
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Operating system and version
+    validations:
+      required: true
+  - type: dropdown
+    id: transport
+    attributes:
+      label: Connection
+      options:
+        - 2.4 GHz receiver
+        - USB cable
+        - Offline
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Steps, expected result and actual result
+      description: Include the keyboard variant and affected feature. Do not upload full profiles.
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Optional diagnostics
+      description: Include relevant lines from aula doctor after removing personal details.
+      render: text

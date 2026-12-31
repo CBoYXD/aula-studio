@@ -1,0 +1,8 @@
+{
+  "effect": "Scanner",
+  "speed": 1.25,
+  "gain": 0.8,
+  "color": [84, 160, 255],
+  "mirror": true,
+  "smoothing": 0.25
+}

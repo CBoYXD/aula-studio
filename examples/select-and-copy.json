@@ -1,0 +1,9 @@
+{
+  "name": "Select and copy",
+  "steps": [
+    { "action": 65540, "hold_ms": 64, "delay_ms": 90 },
+    { "action": 65542, "hold_ms": 56, "delay_ms": 50 }
+  ],
+  "repeats": 1,
+  "mode": "Count"
+}

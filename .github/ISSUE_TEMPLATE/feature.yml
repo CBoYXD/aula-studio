@@ -1,0 +1,17 @@
+name: Feature request
+description: Suggest a keyboard, editor or CLI improvement.
+title: "[Feature] "
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: What are you trying to do?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How should it work?
+      description: Include the model and transport for hardware-specific features.
+    validations:
+      required: true

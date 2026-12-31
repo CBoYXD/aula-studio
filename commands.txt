@@ -1,0 +1,64 @@
+Aula Studio    Independent configurator for AULA F75
+Not affiliated with or endorsed by AULA.
+
+  aula                                    Open the desktop editor
+  aula --help | --version
+  aula licenses                           Show licenses and third-party notices
+  aula status                             Battery, sleep, debounce and onboard effect
+  aula doctor                             Check reads over USB or the receiver
+  aula battery | sleep get
+  aula sleep SECONDS                      60, 90, 120, 180, 240, 300, 600, 900 or 1200
+  aula sleep never                        Request no wireless sleep, firmware dependent
+  aula debounce MS                        1 to 5
+
+Onboard lighting
+
+  aula effect list
+  aula effect set NAME [--brightness 0..9] [--speed 0..4]
+                       [--color-index 0..7] [--color RRGGBB]
+  aula effect set Static --color-index 0 --color 7733ff
+  aula color 12AAFF [W A S D]             Omit keys to color the whole board
+
+Live desktop effects
+
+  aula anim list
+  aula anim start Orbit [OPTIONS] [--time SECONDS] [--daemon]
+  aula anim stop                          Stop a temporary background preview
+  aula anim default                       Print the saved default and player status
+  aula anim default "Key heat" [OPTIONS]  Play now and at sign-in
+  aula anim start --preset NAME [OPTIONS]
+  aula anim default --preset NAME [OPTIONS]
+  aula anim clear                         Remove the default and use onboard lighting
+  aula audio list                         List system playback outputs
+
+  OPTIONS   --speed 0.1..5    --brightness 0..2    --color RRGGBB
+            --mirror          --smoothing 0..1
+  Some controls depend on the effect. Audio uses system playback.
+  Stop a foreground preview with Ctrl+C. Defaults require a desktop session.
+
+Keys and macros
+
+  aula keys types                         List assignment names
+  aula keys show [LAYER]
+  aula keys set Caps Ctrl+Z [LAYER]
+  aula keys reset-key Caps [LAYER]
+  aula keys reset-layer [LAYER]
+  aula macro check FILE                   Validate a macro offline and show its size
+  aula macro assign FILE KEY [LAYER]      Write and verify a macro binding
+
+  LAYER     Default, FN1, FN2 or Tap. Omit it to use Default.
+  Quote key and action names with spaces. The physical Fn key is reserved.
+
+Local library
+
+  aula backup NAME                        Save current keyboard settings
+  aula profile diff NAME                  Compare with the keyboard without writing
+  aula restore [NAME]                     Restore a snapshot, Original by default
+  aula profile list
+  aula profile check FILE
+  aula profile import FILE NAME           Save under a new name
+  aula profile export NAME FILE           Export to a new JSON file
+
+  Replace "profile" with "preset" for live effects or "macro" for sequences.
+  Use only trusted files. CLI changes to the keyboard take effect immediately.
+  Previous is the automatic snapshot before the last write.
